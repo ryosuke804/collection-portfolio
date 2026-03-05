@@ -1,0 +1,46 @@
+{
+  "name": "pokemon-portfolio-web",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start --web",
+    "start:native": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "dev": "expo start --web --clear",
+    "proxy": "node ./tools/snkrdunk-proxy.mjs",
+    "dev:all": "concurrently -k \"npm:proxy\" \"npm:dev\""
+  },
+  "dependencies": {
+    "@react-native-community/datetimepicker": "8.4.4",
+    "@react-native-community/slider": "5.0.1",
+    "@react-navigation/bottom-tabs": "^7.14.0",
+    "@react-navigation/native": "^7.1.28",
+    "@react-navigation/native-stack": "^7.13.0",
+    "drizzle-orm": "^0.45.1",
+    "express": "^4.21.2",
+    "expo": "~54.0.33",
+    "expo-crypto": "~15.0.8",
+    "expo-file-system": "~19.0.21",
+    "expo-image": "~3.0.11",
+    "expo-sqlite": "~16.0.10",
+    "expo-status-bar": "~3.0.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.16.0",
+    "react-native-svg": "^15.15.3",
+    "react-native-web": "^0.21.0",
+    "zustand": "^5.0.11"
+  },
+  "devDependencies": {
+    "@types/react": "~19.1.0",
+    "concurrently": "^9.2.1",
+    "drizzle-kit": "^0.31.9",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
